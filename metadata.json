@@ -1,0 +1,7 @@
+{
+  "name": "BioMed AI Emergency Support",
+  "description": "Biometric AI-Powered Emergency Clinical Decision Support System for instant patient identification and life-saving treatment insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
